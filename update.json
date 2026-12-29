@@ -1,16 +1,16 @@
 {
   "dev": {
-    "versionCode": 28059,
-    "versionName": "2.80.59",
-    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.59/Star-grpc-X-Dev-2.80.59.apk",
-    "sha256": "73c74cc12bea7a5655d2746b07b7348fa0c525feb8a19b62ab7482211df4dda5",
-    "notas": "Modo demo agora também busca atualização de verdade."
+    "versionCode": 28060,
+    "versionName": "2.80.60",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.60/Star-grpc-X-Dev-2.80.60.apk",
+    "sha256": "157469cd2003d9665b236cafddd878db1ee055bac7d1c784fdc280181e54a7ac",
+    "notas": "Nova tela de reconexão liquid glass com vídeo de fundo embutido no app."
   },
   "cliente": {
-    "versionCode": 28059,
-    "versionName": "2.80.59",
-    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.59/Star-grpc-X-Cliente-2.80.59.apk",
-    "sha256": "d671a105a6d829e838e680de8fa0ea0a4bed8544597a5f8b419e847100ec61bf",
-    "notas": "Modo demo agora também busca atualização de verdade."
+    "versionCode": 28060,
+    "versionName": "2.80.60",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.60/Star-grpc-X-Cliente-2.80.60.apk",
+    "sha256": "186a4cb68afd991a94f0f23ddbe573f983000bba3f004602209cd740a7dd930e",
+    "notas": "Nova tela de reconexão liquid glass com vídeo de fundo embutido no app."
   }
 }
