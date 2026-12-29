@@ -1,16 +1,16 @@
 {
   "dev": {
-    "versionCode": 28055,
-    "versionName": "2.80.55",
-    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.55/Star-grpc-X-Dev-2.80.55.apk",
-    "sha256": "f6fa60c45be7573f0bd8f3af63a79ab42add73c1b850e581805f276e9eb15730",
-    "notas": "Correção: o Dev agora baixa a atualização do Dev, e o Cliente a do Cliente."
+    "versionCode": 28056,
+    "versionName": "2.80.56",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.56/Star-grpc-X-Dev-2.80.56.apk",
+    "sha256": "4bcd328c29d8be0f85e998eb78a76aebc03b1df9820dbdc1b7ec84ae3c19c611",
+    "notas": "Versão no splash e no Sobre, com animação e modal ao buscar atualização."
   },
   "cliente": {
-    "versionCode": 28055,
-    "versionName": "2.80.55",
-    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.55/Star-grpc-X-Cliente-2.80.55.apk",
-    "sha256": "a24f6201c62e8bf7b8f5fb9e57c01975c677fbd589cb5209e8fcb31f18744503",
-    "notas": "Correção: o Cliente agora baixa a atualização do Cliente, e o Dev a do Dev."
+    "versionCode": 28056,
+    "versionName": "2.80.56",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.56/Star-grpc-X-Cliente-2.80.56.apk",
+    "sha256": "a895286e6c5c32c0e478839db88e95a651a0a8beb864445e27c2da412d5c235a",
+    "notas": "Versão no splash e no Sobre, com animação e modal ao buscar atualização."
   }
 }
