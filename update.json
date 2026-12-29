@@ -1,16 +1,16 @@
 {
   "dev": {
-    "versionCode": 28058,
-    "versionName": "2.80.58",
-    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.58/Star-grpc-X-Dev-2.80.58.apk",
-    "sha256": "9d35139c191b4e4c793b7ad13231add8a46d819f7d08f4d383495d8e9124a4e7",
-    "notas": "Novo visual azul espacial, ícones novos (Dev foguete, Cliente satélite) e script oficial atualizado com splash refinado."
+    "versionCode": 28059,
+    "versionName": "2.80.59",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.59/Star-grpc-X-Dev-2.80.59.apk",
+    "sha256": "73c74cc12bea7a5655d2746b07b7348fa0c525feb8a19b62ab7482211df4dda5",
+    "notas": "Modo demo agora também busca atualização de verdade."
   },
   "cliente": {
-    "versionCode": 28058,
-    "versionName": "2.80.58",
-    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.58/Star-grpc-X-Cliente-2.80.58.apk",
-    "sha256": "684504065ac8b37f02272c4f2c98528f320e84601bd1f64a7b1b81a4f75a1eb4",
-    "notas": "Novo visual azul espacial, ícones novos (Dev foguete, Cliente satélite) e script oficial atualizado com splash refinado."
+    "versionCode": 28059,
+    "versionName": "2.80.59",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.59/Star-grpc-X-Cliente-2.80.59.apk",
+    "sha256": "d671a105a6d829e838e680de8fa0ea0a4bed8544597a5f8b419e847100ec61bf",
+    "notas": "Modo demo agora também busca atualização de verdade."
   }
 }
