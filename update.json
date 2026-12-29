@@ -1,16 +1,16 @@
 {
   "dev": {
-    "versionCode": 28053,
-    "versionName": "2.80.53",
-    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.53/Star-grpc-X-Dev-2.80.53.apk",
-    "sha256": "5fae8dc3a7e10bd1d01e56d2a62bab3e513904c7995d28986737cadc8f298385",
-    "notas": "Atualização verificada a cada 10 segundos no Dev, ao abrir e ao voltar ao app."
+    "versionCode": 28055,
+    "versionName": "2.80.55",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.55/Star-grpc-X-Dev-2.80.55.apk",
+    "sha256": "f6fa60c45be7573f0bd8f3af63a79ab42add73c1b850e581805f276e9eb15730",
+    "notas": "Correção: o Dev agora baixa a atualização do Dev, e o Cliente a do Cliente."
   },
   "cliente": {
-    "versionCode": 28053,
-    "versionName": "2.80.53",
-    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.53/Star-grpc-X-Cliente-2.80.53.apk",
-    "sha256": "ec8a97f05929e1e8182c626f35bc29e61dca634c1dbfc3441850eb4b0e63a0b4",
-    "notas": "Atualização verificada a cada 5 minutos, ao abrir e ao voltar ao app."
+    "versionCode": 28055,
+    "versionName": "2.80.55",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.55/Star-grpc-X-Cliente-2.80.55.apk",
+    "sha256": "a24f6201c62e8bf7b8f5fb9e57c01975c677fbd589cb5209e8fcb31f18744503",
+    "notas": "Correção: o Cliente agora baixa a atualização do Cliente, e o Dev a do Dev."
   }
 }
