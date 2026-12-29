@@ -1,0 +1,16 @@
+{
+  "dev": {
+    "versionCode": 28051,
+    "versionName": "2.80.51",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.51/Star-grpc-X-Dev-2.80.51.apk",
+    "sha256": "ba083bc469116c13db4e6571a3b0d7eb7a04ab49662b2d54b3b51dd94c3fabad",
+    "notas": "Atualizador dentro do app pelo GitHub, tela de reconexão, botão STARLINK separado e tema âmbar no Dev."
+  },
+  "cliente": {
+    "versionCode": 28051,
+    "versionName": "2.80.51",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.51/Star-grpc-X-Cliente-2.80.51.apk",
+    "sha256": "01724cb22ab71abcd816fefc1f70aea485e59a1dc432b47f2d6484a93175d189",
+    "notas": "Atualizador dentro do app pelo GitHub, tela de reconexão e botão STARLINK separado."
+  }
+}
