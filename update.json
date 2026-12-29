@@ -1,16 +1,16 @@
 {
   "dev": {
-    "versionCode": 28057,
-    "versionName": "2.80.57",
-    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.57/Star-grpc-X-Dev-2.80.57.apk",
-    "sha256": "4c8ed18ce5d64870e0064625041c3978678012327c908c99751af797e4093b37",
-    "notas": "Sem antena: contagem de 15s, depois botão MODO DEMO, e continua verificando a conexão."
+    "versionCode": 28058,
+    "versionName": "2.80.58",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.58/Star-grpc-X-Dev-2.80.58.apk",
+    "sha256": "9d35139c191b4e4c793b7ad13231add8a46d819f7d08f4d383495d8e9124a4e7",
+    "notas": "Novo visual azul espacial, ícones novos (Dev foguete, Cliente satélite) e script oficial atualizado com splash refinado."
   },
   "cliente": {
-    "versionCode": 28057,
-    "versionName": "2.80.57",
-    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.57/Star-grpc-X-Cliente-2.80.57.apk",
-    "sha256": "7ac59c73d8ce65f82ebac1f00e586d85d2cea12ff08cdbdd17637b2d4f76eca0",
-    "notas": "Sem antena: contagem de 15s, depois botão MODO DEMO, e continua verificando a conexão."
+    "versionCode": 28058,
+    "versionName": "2.80.58",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.58/Star-grpc-X-Cliente-2.80.58.apk",
+    "sha256": "684504065ac8b37f02272c4f2c98528f320e84601bd1f64a7b1b81a4f75a1eb4",
+    "notas": "Novo visual azul espacial, ícones novos (Dev foguete, Cliente satélite) e script oficial atualizado com splash refinado."
   }
 }
