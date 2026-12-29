@@ -1,16 +1,16 @@
 {
   "dev": {
-    "versionCode": 28052,
-    "versionName": "2.80.52",
-    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.52/Star-grpc-X-Dev-2.80.52.apk",
-    "sha256": "03100570852edc70cbeac9466a2d076d14e32e98de73655b725bb0084676a812",
-    "notas": "Tela de desconexão mais limpa: Mini animada procurando sinal e só o botão de Wi-Fi."
+    "versionCode": 28053,
+    "versionName": "2.80.53",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.53/Star-grpc-X-Dev-2.80.53.apk",
+    "sha256": "5fae8dc3a7e10bd1d01e56d2a62bab3e513904c7995d28986737cadc8f298385",
+    "notas": "Atualização verificada a cada 10 segundos no Dev, ao abrir e ao voltar ao app."
   },
   "cliente": {
-    "versionCode": 28052,
-    "versionName": "2.80.52",
-    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.52/Star-grpc-X-Cliente-2.80.52.apk",
-    "sha256": "f6365fa3c24855e4e5bb79909c537177e5293a84e2a2226a8e561b167e97e018",
-    "notas": "Tela de desconexão mais limpa: Mini animada procurando sinal e só o botão de Wi-Fi."
+    "versionCode": 28053,
+    "versionName": "2.80.53",
+    "url": "https://github.com/dkaortiz/star-grpc-x/releases/download/v2.80.53/Star-grpc-X-Cliente-2.80.53.apk",
+    "sha256": "ec8a97f05929e1e8182c626f35bc29e61dca634c1dbfc3441850eb4b0e63a0b4",
+    "notas": "Atualização verificada a cada 5 minutos, ao abrir e ao voltar ao app."
   }
 }
